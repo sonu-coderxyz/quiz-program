@@ -1,0 +1,19 @@
+{
+  "name": "quiz-program",
+  "version": "1.0.0",
+  "description": "A Quiz Program with dynamic questions and score tracking. Frontend: HTML/CSS/JS. Backend: Node.js/Express.js.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
+  },
+  "keywords": ["quiz", "express", "javascript"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

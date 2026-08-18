@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Program</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/quiz.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="brand">
+        <div class="brand-mark">Q</div>
+        <span class="brand-name">Quiz Program</span>
+      </div>
+      <span class="eyebrow">Dynamic Quiz</span>
+    </header>
+
+    <!-- START SCREEN -->
+    <section id="start-screen" class="card">
+      <h1 class="hero-title">Test what<br /><span>you actually know.</span></h1>
+      <p class="hero-sub">Ten questions, pulled live from the server. Answer honestly &mdash; the score doesn't lie.</p>
+
+      <label class="field-label" for="player-name">Your name</label>
+      <input id="player-name" class="text-input" type="text" placeholder="e.g. Full Name" maxlength="40" autocomplete="off" />
+
+      <div class="meta-row">
+        <span class="meta-chip" id="question-count-chip">Loading questions&hellip;</span>
+        <span class="meta-chip">No time limit</span>
+        <span class="meta-chip">Mixed categories</span>
+      </div>
+
+      <div style="margin-top: 26px;">
+        <button id="start-btn" class="btn btn-primary" disabled>Start Quiz</button>
+      </div>
+      <p id="start-error" class="text-dim hidden" style="margin-top: 12px; color: var(--color-wrong);"></p>
+    </section>
+
+    <!-- LOADING SCREEN -->
+    <section id="loading-screen" class="card hidden">
+      <div class="state-message">
+        <div class="spinner"></div>
+        Loading your quiz&hellip;
+      </div>
+    </section>
+
+    <!-- QUIZ SCREEN -->
+    <section id="quiz-screen" class="card hidden">
+      <div class="progress-meta">
+        <span class="progress-count" id="progress-count">Question 1 of 10</span>
+        <span class="score-live" id="score-live">Score: 0</span>
+      </div>
+      <div class="progress-track" id="progress-track"></div>
+
+      <span class="category-tag" id="category-tag">Category</span>
+      <h2 class="question-text" id="question-text">Loading question&hellip;</h2>
+
+      <div class="options-list" id="options-list"></div>
+
+      <div class="quiz-footer">
+        <button id="quit-btn" class="btn btn-ghost">Quit</button>
+        <button id="next-btn" class="btn btn-primary" disabled>Next Question</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

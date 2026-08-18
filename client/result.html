@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Results | Quiz Program</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/quiz.css" />
+  <style>
+    .result-hero {
+      text-align: center;
+      padding: 8px 0 28px;
+    }
+    .result-badge {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-text-dim);
+      margin-bottom: 6px;
+    }
+    .result-score {
+      font-family: var(--font-display);
+      font-size: clamp(56px, 14vw, 96px);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--color-accent);
+      letter-spacing: -0.03em;
+    }
+    .result-score span {
+      font-size: 0.35em;
+      color: var(--color-text-dim);
+      font-weight: 500;
+      margin-left: 6px;
+    }
+    .result-verdict {
+      margin-top: 10px;
+      font-size: 16px;
+      color: var(--color-text-dim);
+    }
+    .breakdown-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 24px 0 28px;
+    }
+    .breakdown-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--color-border);
+      background: var(--color-bg-soft);
+    }
+    .breakdown-item.correct { border-color: rgba(45, 212, 191, 0.5); }
+    .breakdown-item.wrong { border-color: rgba(255, 107, 107, 0.5); }
+    .breakdown-mark {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--color-accent-ink);
+    }
+    .breakdown-item.correct .breakdown-mark { background: var(--color-correct); }
+    .breakdown-item.wrong .breakdown-mark { background: var(--color-wrong); }
+    .breakdown-q { font-size: 14px; line-height: 1.4; }
+    .breakdown-answer { font-size: 12px; color: var(--color-text-dim); margin-top: 4px; }
+    .result-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="brand">
+        <div class="brand-mark">Q</div>
+        <span class="brand-name">Quiz Program</span>
+      </div>
+      <span class="eyebrow">Results</span>
+    </header>
+
+    <section id="result-screen" class="card hidden">
+      <div class="result-hero">
+        <div class="result-badge" id="result-name">Player</div>
+        <div class="result-score" id="result-score">0<span id="result-total">/10</span></div>
+        <p class="result-verdict" id="result-verdict">Calculating your verdict&hellip;</p>
+      </div>
+
+      <div class="breakdown-list" id="breakdown-list"></div>
+
+      <div class="result-actions">
+        <a href="index.html" class="btn btn-primary">Play Again</a>
+        <a href="index.html" class="btn btn-ghost" id="home-link">Back to Start</a>
+      </div>
+    </section>
+
+    <section id="empty-screen" class="card hidden">
+      <div class="state-message">
+        No result found. Take the quiz first.
+        <div style="margin-top: 18px;">
+          <a href="index.html" class="btn btn-primary">Go to Quiz</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/result.js"></script>
+</body>
+</html>

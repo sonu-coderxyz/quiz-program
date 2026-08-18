@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1787045252378,
+    "name": "Sonu Kumar",
+    "score": 2,
+    "total": 10,
+    "percentage": 20,
+    "breakdown": [
+      {
+        "id": 1,
+        "question": "Which planet is known as the Red Planet?",
+        "selected": 0,
+        "correctAnswer": 1,
+        "correct": false
+      },
+      {
+        "id": 2,
+        "question": "Who wrote the play 'Romeo and Juliet'?",
+        "selected": 0,
+        "correctAnswer": 2,
+        "correct": false
+      },
+      {
+        "id": 3,
+        "question": "What is the capital city of Japan?",
+        "selected": 3,
+        "correctAnswer": 3,
+        "correct": true
+      },
+      {
+        "id": 4,
+        "question": "Which language runs natively in the browser?",
+        "selected": 1,
+        "correctAnswer": 1,
+        "correct": true
+      },
+      {
+        "id": 5,
+        "question": "What is the largest ocean on Earth?",
+        "selected": 0,
+        "correctAnswer": 3,
+        "correct": false
+      },
+      {
+        "id": 6,
+        "question": "Which gas do plants absorb from the atmosphere for photosynthesis?",
+        "selected": 0,
+        "correctAnswer": 2,
+        "correct": false
+      },
+      {
+        "id": 7,
+        "question": "How many players are on a standard football (soccer) team on the field?",
+        "selected": 0,
+        "correctAnswer": 2,
+        "correct": false
+      },
+      {
+        "id": 8,
+        "question": "Which company developed the Node.js runtime environment?",
+        "selected": 1,
+        "correctAnswer": 2,
+        "correct": false
+      },
+      {
+        "id": 9,
+        "question": "What is the chemical symbol for Gold?",
+        "selected": 3,
+        "correctAnswer": 2,
+        "correct": false
+      },
+      {
+        "id": 10,
+        "question": "Which country gifted the Statue of Liberty to the USA?",
+        "selected": 2,
+        "correctAnswer": 1,
+        "correct": false
+      }
+    ],
+    "submittedAt": "2026-08-18T09:27:32.378Z"
+  }
+]

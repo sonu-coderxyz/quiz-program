@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": 1,
+    "category": "Science"
+  },
+  {
+    "id": 2,
+    "question": "Who wrote the play 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "Mark Twain", "William Shakespeare", "Leo Tolstoy"],
+    "answer": 2,
+    "category": "Literature"
+  },
+  {
+    "id": 3,
+    "question": "What is the capital city of Japan?",
+    "options": ["Seoul", "Beijing", "Bangkok", "Tokyo"],
+    "answer": 3,
+    "category": "Geography"
+  },
+  {
+    "id": 4,
+    "question": "Which language runs natively in the browser?",
+    "options": ["Python", "JavaScript", "Java", "C++"],
+    "answer": 1,
+    "category": "Technology"
+  },
+  {
+    "id": 5,
+    "question": "What is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    "answer": 3,
+    "category": "Geography"
+  },
+  {
+    "id": 6,
+    "question": "Which gas do plants absorb from the atmosphere for photosynthesis?",
+    "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+    "answer": 2,
+    "category": "Science"
+  },
+  {
+    "id": 7,
+    "question": "How many players are on a standard football (soccer) team on the field?",
+    "options": ["9", "10", "11", "12"],
+    "answer": 2,
+    "category": "Sports"
+  },
+  {
+    "id": 8,
+    "question": "Which company developed the Node.js runtime environment?",
+    "options": ["Google", "Microsoft", "OpenJS Foundation / Ryan Dahl", "Facebook"],
+    "answer": 2,
+    "category": "Technology"
+  },
+  {
+    "id": 9,
+    "question": "What is the chemical symbol for Gold?",
+    "options": ["Go", "Gd", "Au", "Ag"],
+    "answer": 2,
+    "category": "Science"
+  },
+  {
+    "id": 10,
+    "question": "Which country gifted the Statue of Liberty to the USA?",
+    "options": ["Spain", "France", "United Kingdom", "Italy"],
+    "answer": 1,
+    "category": "History"
+  }
+]
